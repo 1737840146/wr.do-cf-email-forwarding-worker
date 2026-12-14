@@ -11,7 +11,7 @@
 		"enabled": true,
 	},
 	"vars": {
-		"APP_API_URL": "https://wrdo.luer.eu.org/api/email/catcher",
+		"APP_API_URL": "https://wrdo.luer.eu.org/api/v1/email-catcher",
 		"ENABLE_ATTACHMENTS": "1",
 		"SEND_API_KEY": "",
 	},
