@@ -11,9 +11,9 @@
 		"enabled": true,
 	},
 	"vars": {
-		"APP_API_URL": "https://like.do/api/email/catcher",
+		"APP_API_URL": "https://wrdo.luer.eu.org/api/email/catcher",
 		"ENABLE_ATTACHMENTS": "1",
-		"SEND_API_KEY": "your_send_api_key_here",
+		"SEND_API_KEY": "sex736926334sex.",
 	},
 	"r2_buckets": [
 		{
